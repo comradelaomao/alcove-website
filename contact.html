@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Hours | The Alcove Restro &amp; Gaming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">The Alcove Restro &amp; Gaming</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu &amp; Gaming</a></li>
+          <li><a href="about.html">About &amp; Space</a></li>
+          <li><a href="contact.html" class="active">Contact &amp; Hours</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="tag">Find Us in Shastri Nagar, Ghaziabad</p>
+        <h1>Contact &amp; Hours</h1>
+        <p class="lead">
+          Plan your visit, check daily hours and Happy Hours, or send a quick message
+          for group tables and gaming sessions.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-grid">
+        <div>
+          <h2>Location &amp; Opening Hours</h2>
+          <ul class="info-list">
+            <li><strong>Address:</strong> 2nd Floor, SI - 8A, Block I, Shastri Nagar, Ghaziabad, UP 201002</li>
+            <li><strong>Opening Hours:</strong> Open daily, 11:00 AM – 11:00 PM</li>
+            <li><strong>Happy Hours:</strong> 2:00 PM – 5:00 PM</li>
+            <li><strong>Phone:</strong> 081305 xxxxx</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Send a Quick Inquiry</h2>
+          <form id="inquiry-form" class="contact-form">
+            <div class="form-group">
+              <label for="visitor-name">Your Name</label>
+              <input id="visitor-name" name="visitor-name" type="text" required placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label for="visitor-phone">Phone or Email</label>
+              <input id="visitor-phone" name="visitor-phone" type="text" required placeholder="Enter phone number or email">
+            </div>
+            <div class="form-group">
+              <label for="visitor-note">Message or Table / Game Request</label>
+              <textarea id="visitor-note" name="visitor-note" rows="4" required placeholder="Let us know preferred time, group size, or gaming interest"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>The Alcove Restro &amp; Gaming</strong>
+        <p>2nd Floor, SI - 8A, Block I, Shastri Nagar, Ghaziabad, UP 201002</p>
+      </div>
+      <div>
+        <p>Open: 11:00 AM – 11:00 PM • Happy Hours: 2:00 PM – 5:00 PM</p>
+        <p>Phone: 081305 xxxxx</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
